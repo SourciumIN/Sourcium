@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Sourcium | Global Sourcing, Simplified</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      padding: 0;
+      line-height: 1.6;
+      background: #f4f4f4;
+    }
+    header {
+      background: #001f3f;
+      color: #fff;
+      padding: 20px 0;
+      text-align: center;
+    }
+    nav ul {
+      list-style: none;
+      display: flex;
+      justify-content: center;
+      background: #0074D9;
+      margin: 0;
+      padding: 10px 0;
+    }
+    nav ul li {
+      margin: 0 15px;
+    }
+    nav ul li a {
+      color: white;
+      text-decoration: none;
+      font-weight: bold;
+    }
+    .container {
+      max-width: 1100px;
+      margin: auto;
+      padding: 20px;
+      background: white;
+    }
+    footer {
+      background: #001f3f;
+      color: white;
+      text-align: center;
+      padding: 20px 0;
+      margin-top: 20px;
+    }
+    .cta {
+      display: inline-block;
+      background: #FF851B;
+      color: white;
+      padding: 10px 20px;
+      margin: 10px 10px 0 0;
+      text-decoration: none;
+      border-radius: 4px;
+    }
+    h2 {
+      color: #001f3f;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Sourcium</h1>
+    <p>Global Sourcing, Simplified.</p>
+  </header>
+
+  <nav>
+    <ul>
+      <li><a href="#about">About Us</a></li>
+      <li><a href="#services">Services</a></li>
+      <li><a href="#quote">Request a Quote</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+  </nav>
+
+  <div class="container">
+    <section id="about">
+      <h2>About Us</h2>
+      <p>At Sourcium, we help businesses across the globe source high-quality products from China and Asia. Whether you're a startup looking for small-scale imports or an enterprise optimizing global supply chains, we’re your trusted sourcing partner.</p>
+      <ul>
+        <li>On-ground presence in China</li>
+        <li>Verified suppliers & quality checks</li>
+        <li>End-to-end logistics support</li>
+        <li>Low MOQ support for startups</li>
+        <li>Transparent pricing & updates</li>
+      </ul>
+    </section>
+
+    <section id="services">
+      <h2>Our Services</h2>
+      <ul>
+        <li><strong>Product Sourcing:</strong> We identify and vet suppliers for your exact needs — from industrial parts to consumer electronics.</li>
+        <li><strong>Supplier Audits & Quality Control:</strong> We conduct factory visits and inspections to ensure quality at every step.</li>
+        <li><strong>Shipping & Customs Support:</strong> Freight booking to customs clearance and last-mile delivery.</li>
+        <li><strong>OEM/Branding Services:</strong> Private-label manufacturing and branded packaging support.</li>
+      </ul>
+      <p><em>Industries Served:</em> Electronics, Apparel, Home Goods, Tools, Auto Parts, Packaging</p>
+    </section>
+
+    <section id="quote">
+      <h2>Request a Quote</h2>
+      <p>Let’s Get You Started. Fill out the form with your product requirements and we’ll respond within 24 hours.</p>
+      <form>
+        <label>Name: <input type="text" name="name" required /></label><br /><br />
+        <label>Company: <input type="text" name="company" /></label><br /><br />
+        <label>Email: <input type="email" name="email" required /></label><br /><br />
+        <label>Product Description:<br /><textarea name="description" rows="4" cols="50"></textarea></label><br /><br />
+        <label>Target Price (optional): <input type="text" name="price" /></label><br /><br />
+        <label>Quantity: <input type="number" name="quantity" /></label><br /><br />
+        <label>Country of Delivery: <input type="text" name="country" /></label><br /><br />
+        <button class="cta">Submit</button>
+      </form>
+    </section>
+
+    <section id="contact">
+      <h2>Contact Us</h2>
+      <p><strong>Sourcium Global Pvt. Ltd.</strong><br />
+      📍 Chennai, India<br />
+      🌐 Sourcing Office: Guangzhou, China<br />
+      📧 hello@sourcium.com<br />
+      📞 +91-XXXXXXXXXX<br />
+      🌍 www.sourcium.com</p>
+    </section>
+  </div>
+
+  <footer>
+    <p>&copy; 2025 Sourcium. All rights reserved.</p>
+  </footer>
+</body>
+</html>
